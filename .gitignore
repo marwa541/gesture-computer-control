@@ -1,0 +1,8 @@
+# created when the program runs
+hand_controller.log
+hand_landmarker.task
+vosk-model-*/
+vosk-model-*.zip
+my_snap.json
+.quit_request
+__pycache__/

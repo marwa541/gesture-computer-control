@@ -1,0 +1,8 @@
+mediapipe>=0.10.20
+pycaw
+comtypes
+screen-brightness-control
+pystray
+pillow
+vosk
+sounddevice
